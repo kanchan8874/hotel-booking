@@ -104,39 +104,31 @@ export const hotels = [
             price: "US$ 412.64",
             cancellationPolicy: true,
             facilities: ["Air conditioning", "Bathrobe", "Bathtub", "Heating", "+13 more"]
-          },
-          {
-            name: "SPECIAL DEAL RO",
-            price: "US$ 348.46",
-            cancellationPolicy: true,
-            facilities: ["Air conditioning", "Bathrobe", "Bathtub", "Heating", "+13 more"]
-          }
-        ]
-      },
-      {
-        type: "Junior Suite",
-        beds: "1 Bed",
-        bedrooms: 1,
-        id: "1406055",
-        maxGuests: "2 Adults, 1 Children, 1 Infants",
-        availableRooms: 5,
-        plans: [
-          {
-            name: "FLEX WITH BREAKFAST",
-            price: "US$ 593.08",
-            cancellationPolicy: true,
-            facilities: ["Air conditioning", "Bathrobe", "Bathtub", "Heating", "+13 more"]
-          },
-          {
-            name: "LONG STAY DEAL",
-            price: "US$ 488.89",
-            cancellationPolicy: true,
-            facilities: ["Air conditioning", "Bathrobe", "Bathtub", "Heating", "+13 more"]
           }
         ]
       }
     ]
   },
+  { id: "h1", name: "The Plaza", rating: "Excellent", ratingScore: 5, stars: 5, price: "$1,200.00", image: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=600", available: true, location: "New York" },
+  { id: "h2", name: "Burj Al Arab", rating: "Excellent", ratingScore: 5, stars: 5, price: "$2,500.00", image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=600", available: true, location: "Dubai" },
+  { id: "h3", name: "Marina Bay Sands", rating: "Exceptional", ratingScore: 5, stars: 5, price: "$850.00", image: "https://images.unsplash.com/photo-1549294413-26f195200c16?auto=format&fit=crop&q=80&w=600", available: true, location: "Singapore" },
+  { id: "h4", name: "The Ritz-Carlton", rating: "Very Good", ratingScore: 4, stars: 5, price: "$650.00", image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=600", available: true, location: "Paris" },
+  { id: "h5", name: "Hotel Danieli", rating: "Good", ratingScore: 3.5, stars: 5, price: "$920.00", image: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=600", available: true, location: "Venice" },
+  { id: "h6", name: "Four Seasons Hotel George V", rating: "Excellent", ratingScore: 5, stars: 5, price: "$1,500.00", image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=600", available: true, location: "Paris" },
+  { id: "h7", name: "The Savoy", rating: "Very Good", ratingScore: 4.5, stars: 5, price: "$780.00", image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=600", available: true, location: "London" },
+  { id: "h8", name: "Aman Tokyo", rating: "Excellent", ratingScore: 5, stars: 5, price: "$1,100.00", image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&q=80&w=600", available: true, location: "Tokyo" },
+  { id: "h9", name: "Belmond Hotel Caruso", rating: "Excellent", ratingScore: 5, stars: 5, price: "$1,350.00", image: "https://images.unsplash.com/photo-1564501025351-b1d851419527?auto=format&fit=crop&q=80&w=600", available: true, location: "Ravello" },
+  { id: "h10", name: "The Langham", rating: "Very Good", ratingScore: 4.2, stars: 5, price: "$520.00", image: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&q=80&w=600", available: true, location: "Melbourne" },
+  { id: "h11", name: "Hotel Astoria", rating: "Good", ratingScore: 3.8, stars: 5, price: "$450.00", image: "https://images.unsplash.com/photo-1578683010236-d716f9a3f261?auto=format&fit=crop&q=80&w=600", available: true, location: "Saint Petersburg" },
+  { id: "h12", name: "Claridge's", rating: "Excellent", ratingScore: 4.9, stars: 5, price: "$950.00", image: "https://images.unsplash.com/photo-1551270273-0498a4da4d5c?auto=format&fit=crop&q=80&w=600", available: true, location: "London" },
+  { id: "h13", name: "Park Hyatt", rating: "Very Good", ratingScore: 4.4, stars: 5, price: "$600.00", image: "https://images.unsplash.com/photo-1561501900-3701fa6a0864?auto=format&fit=crop&q=80&w=600", available: true, location: "Sydney" },
+  { id: "h14", name: "Atlantis The Palm", rating: "Exceptional", ratingScore: 5, stars: 5, price: "$1,800.00", image: "https://images.unsplash.com/photo-1549294413-26f195200c16?auto=format&fit=crop&q=80&w=600", available: true, location: "Dubai" },
+  { id: "h15", name: "The Peninsula", rating: "Excellent", ratingScore: 4.8, stars: 5, price: "$750.00", image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=600", available: true, location: "Hong Kong" },
+  { id: "h16", name: "Badrutt's Palace", rating: "Very Good", ratingScore: 4.3, stars: 5, price: "$1,300.00", image: "https://images.unsplash.com/photo-1615460541112-921829020942?auto=format&fit=crop&q=80&w=600", available: true, location: "St. Moritz" },
+  { id: "h17", name: "Fairmont Banff Springs", rating: "Good", ratingScore: 3.9, stars: 4, price: "$480.00", image: "https://images.unsplash.com/photo-1520250422272-132d73f1d86d?auto=format&fit=crop&q=80&w=600", available: true, location: "Banff" },
+  { id: "h18", name: "The Dorchester", rating: "Excellent", ratingScore: 4.7, stars: 5, price: "$890.00", image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=600", available: true, location: "London" },
+  { id: "h19", name: "Shangri-La Hotel", rating: "Very Good", ratingScore: 4.6, stars: 5, price: "$720.00", image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=600", available: true, location: "Shangai" },
+  { id: "h20", name: "Waldorf Astoria", rating: "Excellent", ratingScore: 5, stars: 5, price: "$1,100.00", image: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=600", available: true, location: "Beverly Hills" },
 ];
 
 export const activities = [

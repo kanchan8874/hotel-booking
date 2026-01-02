@@ -51,14 +51,16 @@ export function HotelPreBooking({ hotel, room, plan, onCancel, onBook }) {
       </div>
 
       {/* Content Area */}
-      <div className="max-w-[1100px] mx-auto -mt-16 relative z-30 pb-20 space-y-6">
+      <div className="max-w-[1100px] mx-auto  relative z-30 pb-20 space-y-6">
         
         {/* Hotel Information Card */}
-        <div className="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
-          <div className="px-8 py-6">
-            <h3 className="text-[22px] font-bold text-[#1e293b] border-b-2 border-[#21a67a] inline-block pb-2 mb-8">
-              Hotel Information
-            </h3>
+        <div className="bg-white rounded-3xl shadow-xl border border-gray-200 overflow-hidden">
+          <div className="px-8 py-8">
+            <div className="border-b-2 border-[#21a67a] pb-3 mb-8">
+              <h3 className="text-[24px] font-bold text-[#1e293b]">
+                Hotel Information
+              </h3>
+            </div>
             
             <div className="grid grid-cols-2 gap-x-20 gap-y-6">
               <div className="flex justify-between items-center text-[15px]">
@@ -100,11 +102,13 @@ export function HotelPreBooking({ hotel, room, plan, onCancel, onBook }) {
         </div>
 
         {/* Additional Information Card */}
-        <div className="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
-          <div className="px-8 py-6">
-            <h3 className="text-[22px] font-bold text-[#1e293b] border-b-2 border-[#21a67a] inline-block pb-2 mb-8">
-              Additional Information
-            </h3>
+        <div className="bg-white rounded-3xl shadow-xl border border-gray-100 overflow-hidden">
+          <div className="px-8 py-8">
+            <div className="border-b-2 border-[#21a67a] pb-3 mb-8">
+              <h3 className="text-[24px] font-bold text-[#1e293b]">
+                Additional Information
+              </h3>
+            </div>
             <div className="flex justify-between items-center">
               <span className="text-gray-500 font-bold text-[15px]">Guest Count</span>
               <span className="text-[#1e293b] font-bold text-[15px]">Adults: 1, Children: 0, Infants: 0</span>
@@ -113,11 +117,13 @@ export function HotelPreBooking({ hotel, room, plan, onCancel, onBook }) {
         </div>
 
         {/* Guest Details Card */}
-        <div className="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
-          <div className="px-8 py-6">
-            <h3 className="text-[22px] font-bold text-[#1e293b] border-b-2 border-[#21a67a] inline-block pb-2 mb-8">
-              Guest Details
-            </h3>
+        <div className="bg-white rounded-3xl shadow-xl border border-gray-100 overflow-hidden">
+          <div className="px-8 py-8">
+            <div className="border-b-2 border-[#21a67a] pb-3 mb-8">
+              <h3 className="text-[24px] font-bold text-[#1e293b]">
+                Guest Details
+              </h3>
+            </div>
             
             <div className="grid grid-cols-3 gap-6 mb-8">
               <div className="space-y-2">

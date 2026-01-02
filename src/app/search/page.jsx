@@ -95,6 +95,15 @@ const hotels = [
     image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=600", 
     available: false 
   },
+   { 
+    name: "Rove Dubai Marina", 
+    rating: "Good", 
+    ratingScore: 3, 
+    stars: 3, 
+    price: "$2,382.73", 
+    image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=600",
+    available: true
+  },
 ];
 
 export default function SearchPage() {
