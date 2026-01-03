@@ -23,12 +23,12 @@ export function Header() {
           <div className="flex items-center justify-between h-20">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3 group">
-              <img 
-                src="/LogoNeww.svg" 
-                alt="Arago Travels Logo" 
-                className="h-10 w-auto"
-              />
-              <span className="text-white font-bold text-xl tracking-tight">ARAGO TRAVELS</span>
+              {/* <img 
+                src="/download.png" 
+                alt="LuxSt@y RooMor@ Logo" 
+                className="h-20 w-auto b"
+              /> */}
+              <span className="text-white font-bold text-2xl tracking-tight ">LuxSt@y RooMora...</span>
             </Link>
 
             {/* Welcome User - Profile Dropdown */}
