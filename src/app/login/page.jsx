@@ -6,7 +6,7 @@ export const metadata = {
 
 export default function LoginPage() {
   return (
-    <main className="min-h-[80vh] flex flex-col items-center justify-center px-4 py-12 bg-surface-50">
+    <main className="min-h-[90vh] flex flex-col items-center  justify-center px-4 py-12 bg-surface-50">
       <LoginForm />
     </main>
   );
